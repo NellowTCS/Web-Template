@@ -5,8 +5,8 @@
   "files": [
     "apple-touch-icon-180x180.png",
     "assets/index-FOi4kX9Q.css",
-    "assets/index-bvylKMQf.js",
-    "assets/index-bvylKMQf.js.map",
+    "assets/index-ib6CRvqw.js",
+    "assets/index-ib6CRvqw.js.map",
     "favicon.ico",
     "favicon.png",
     "index.html",
@@ -22,7 +22,7 @@
     "workbox-57884417.js.map"
   ],
   "modules": [
-    "assets/index-bvylKMQf.js"
+    "assets/index-ib6CRvqw.js"
   ],
-  "timestamp": 1797309533
+  "timestamp": 1797368932
 }
